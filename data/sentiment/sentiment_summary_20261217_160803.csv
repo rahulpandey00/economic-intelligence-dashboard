@@ -1,0 +1,11 @@
+symbol,analyzed_at,article_count,average_sentiment,sentiment_trend,momentum,confidence,recommendation,positive_articles,negative_articles,neutral_articles
+AAPL,2026-12-17T16:08:03.767540,20,0.1141,slightly_bullish,-0.1742,0.8359,mixed_signals,8,0,12
+MSFT,2026-12-17T16:08:03.779498,20,0.1141,slightly_bullish,0.0385,0.8359,positive_momentum,8,0,12
+GOOGL,2026-12-17T16:08:03.789342,20,0.1141,slightly_bullish,-0.1889,0.8359,mixed_signals,8,0,12
+AMZN,2026-12-17T16:08:03.798921,20,0.1141,slightly_bullish,0.1621,0.8359,positive_momentum,8,0,12
+META,2026-12-17T16:08:03.808665,20,0.1141,slightly_bullish,-0.0268,0.8359,mixed_signals,8,0,12
+NVDA,2026-12-17T16:08:03.818185,20,0.1141,slightly_bullish,0.0005,0.8359,positive_momentum,8,0,12
+TSLA,2026-12-17T16:08:03.827518,20,0.1141,slightly_bullish,0.0326,0.8359,positive_momentum,8,0,12
+JPM,2026-12-17T16:08:03.836646,20,0.1141,slightly_bullish,0.0451,0.8359,positive_momentum,8,0,12
+V,2026-12-17T16:08:03.845721,20,0.1141,slightly_bullish,-0.126,0.8359,mixed_signals,8,0,12
+JNJ,2026-12-17T16:08:03.854760,20,0.1141,slightly_bullish,0.0273,0.8359,positive_momentum,8,0,12
